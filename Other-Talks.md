@@ -1,0 +1,2 @@
+[Dana Klug's talk at Creative Commons Global Summit 2020](https://www.youtube.com/watch?v=jS7ZVrENCXs&t=13s).  
+[Tha's OSM Series 3 update on July 8th 2020](https://www.youtube.com/watch?v=stLebOb4yKo&feature=youtu.be)
