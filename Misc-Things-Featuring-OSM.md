@@ -1,5 +1,10 @@
 _This list is not complete, and was only started in 2021._
 
+
+## 2022
+
+["Automated design of potent antimalarials"](https://www.evaristetechnologies.com/post/automated-design-of-potent-antimalarials), post by Evariste on their work with OSM.
+
 ## 2021
 
 ["Open source drug discovery for novel antimalarials"](https://medium.com/ersiliaio/open-source-drug-discovery-for-novel-antimalarials-5ca8d51301fe), on Medium, by Miquel Duran-Frigola from Ersilia.
